@@ -4,6 +4,10 @@
 
 int rb_init(struct ring_buffer *rb, int capacity)
 {
+    if (capacity <= 0)
+    {
+        return -1;
+    }
     rb->data = malloc(capacity * sizeof(int));
     if (rb->data == NULL)
     {
