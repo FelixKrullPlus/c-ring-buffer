@@ -55,7 +55,7 @@ int main(void)
 
 ### 怎么区分空和满
 
-空和满的时候head tail都是0 ,无法区分，所以另外增加count来记录当前环内的数据量,判断rb->count 即可
+空和满的时候head tail相等 ,无法区分，所以另外增加count来记录当前环内的数据量,判断rb->count = 0 || capacity 即可
 
 ### 为什么 `rb_read` 用指针参数返回数据
 
